@@ -1,0 +1,1133 @@
+{
+ "source": "/mnt/user-data/uploads/videoplayback_1.mp4",
+ "outdir": "/tmp/n1/out",
+ "foot": "Corte: Gustavo Machado no Flow Podcast · opinião do convidado",
+ "clips": [
+  {
+   "id": "c1-escravidao-camuflada",
+   "start": 96.05,
+   "end": 205.65,
+   "segs_file": "/tmp/n1/seg/c1.json",
+   "scenes": [
+    {
+     "t": 0,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "x",
+     "lines": [
+      "Capitalismo é",
+      "escravidão moderna?"
+     ],
+     "size": 48,
+     "sub": "segundo o convidado",
+     "subw": 520
+    },
+    {
+     "t": 4.45,
+     "bg": "pur",
+     "kind": "stat",
+     "top": "Da humanidade",
+     "value": 98,
+     "fmt": "{}%",
+     "size": 230,
+     "label": "não tem nada para vender",
+     "sub": "só tem a si mesma: essa é a mercadoria",
+     "subw": 640
+    },
+    {
+     "t": 12.45,
+     "bg": "night",
+     "kind": "icon",
+     "icon": "building",
+     "lines": [
+      "Capital concentrado",
+      "em pouquíssimas mãos"
+     ],
+     "size": 46,
+     "sub": "quem tem as fábricas e a capacidade",
+     "subw": 640
+    },
+    {
+     "t": 28.65,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "money",
+     "lines": [
+      "Nós vendemos",
+      "a capacidade de trabalhar"
+     ],
+     "size": 46,
+     "sub": "o que a gente faz vira mercadoria",
+     "subw": 600
+    },
+    {
+     "t": 47.45,
+     "bg": "cream",
+     "kind": "icon",
+     "icon": "money",
+     "lines": [
+      "Dinheiro é só a",
+      "representação da riqueza"
+     ],
+     "size": 46,
+     "sub": "ninguém se alimenta de dinheiro",
+     "subw": 600
+    },
+    {
+     "t": 66.45,
+     "bg": "pur",
+     "kind": "icon",
+     "icon": "people",
+     "lines": [
+      "A riqueza vem do",
+      "trabalho de quem produz"
+     ],
+     "size": 46,
+     "sub": "criam, desenvolvem e pesquisam",
+     "subw": 600
+    },
+    {
+     "t": 77.45,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "bank",
+     "lines": [
+      "O capitalista parece",
+      "o cara que dá o emprego"
+     ],
+     "size": 46,
+     "sub": "e não o senhor de escravos",
+     "subw": 560
+    },
+    {
+     "t": 84.45,
+     "bg": "cream",
+     "kind": "quote",
+     "lines": [
+      "O dinheiro dele é",
+      "o meu suor, o meu sangue,",
+      "o meu cérebro"
+     ],
+     "size": 44,
+     "hl": [
+      178,
+      19,
+      44
+     ]
+    },
+    {
+     "t": 100.15,
+     "bg": "red",
+     "kind": "icon",
+     "icon": "x",
+     "lines": [
+      "Escravidão moderna,",
+      "camuflada"
+     ],
+     "size": 52,
+     "sub": "“aparentemente somos todos livres”",
+     "subw": 620,
+     "hl": [
+      244,
+      196,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-ia-contra-trabalhadores",
+   "start": 254.9,
+   "end": 357.5,
+   "segs_file": "/tmp/n1/seg/c2.json",
+   "scenes": [
+    {
+     "t": 0,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "up",
+     "lines": [
+      "Empresa lucra mais",
+      "com a tecnologia"
+     ],
+     "size": 46,
+     "sub": "e demite, reduz salários",
+     "subw": 560
+    },
+    {
+     "t": 13.6,
+     "bg": "pur",
+     "kind": "stat",
+     "top": "Exemplo do convidado: com IA",
+     "value": 10,
+     "fmt": "{}x",
+     "size": 230,
+     "label": "mais produtivo",
+     "sub": "dez vezes menos gente",
+     "subw": 520
+    },
+    {
+     "t": 28.1,
+     "bg": "red",
+     "kind": "icon",
+     "icon": "down",
+     "lines": [
+      "Todas as empresas",
+      "fazem o mesmo"
+     ],
+     "size": 46,
+     "sub": "menos gente com dinheiro pra comprar",
+     "subw": 640
+    },
+    {
+     "t": 36.0,
+     "bg": "night",
+     "kind": "icon",
+     "icon": "fire",
+     "lines": [
+      "Crise, colapso",
+      "e guerras"
+     ],
+     "size": 52,
+     "sub": "disputa por fatia de valor excedente",
+     "subw": 640
+    },
+    {
+     "t": 61.3,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "x",
+     "lines": [
+      "A tecnologia é",
+      "colocada contra nós"
+     ],
+     "size": 48,
+     "sub": "o desenvolvimento da nossa capacidade",
+     "subw": 640
+    },
+    {
+     "t": 76.1,
+     "bg": "cream",
+     "kind": "stat",
+     "top": "Deveria ser: trabalhar até",
+     "value": 4,
+     "fmt": "{}h",
+     "size": 230,
+     "label": "de trabalho por dia",
+     "sub": "faço em 4h o que fazia em 8",
+     "subw": 560
+    },
+    {
+     "t": 88.1,
+     "bg": "red",
+     "kind": "stat",
+     "top": "Setor com 1 milhão de pessoas",
+     "value": 500,
+     "fmt": "{} mil",
+     "size": 170,
+     "label": "jogados para fora",
+     "sub": "menos gente para comprar",
+     "subw": 520
+    }
+   ]
+  },
+  {
+   "id": "c4-quem-fica-com-invencao",
+   "start": 515.5,
+   "end": 610.6,
+   "segs_file": "/tmp/n1/seg/c4.json",
+   "scenes": [
+    {
+     "t": 0,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "bank",
+     "lines": [
+      "Quem se beneficia:",
+      "os donos do capital"
+     ],
+     "size": 46,
+     "sub": "não quem criou",
+     "subw": 460
+    },
+    {
+     "t": 3.9,
+     "bg": "pur",
+     "kind": "icon",
+     "icon": "building",
+     "lines": [
+      "Quem inventou a",
+      "tecnologia dos chips?"
+     ],
+     "size": 46,
+     "sub": "nem sabemos os nomes",
+     "subw": 520
+    },
+    {
+     "t": 19.3,
+     "bg": "night",
+     "kind": "versus",
+     "top": "Quem ganha × quem desenvolve",
+     "left": {
+      "icon": "bank",
+      "lines": [
+       "Acionistas",
+       "ganham"
+      ],
+      "big": "LUCRO"
+     },
+     "right": {
+      "icon": "people",
+      "lines": [
+       "Quem",
+       "desenvolve"
+      ],
+      "big": "NADA"
+     }
+    },
+    {
+     "t": 26.1,
+     "bg": "red",
+     "kind": "icon",
+     "icon": "book",
+     "lines": [
+      "A patente fica",
+      "com a empresa"
+     ],
+     "size": 50,
+     "sub": "não com quem desenvolveu",
+     "subw": 560
+    },
+    {
+     "t": 31.6,
+     "bg": "night",
+     "kind": "icon",
+     "icon": "people",
+     "lines": [
+      "Funcionário tem",
+      "uma sacada genial"
+     ],
+     "size": 48,
+     "sub": "a empresa fica com o ganho",
+     "subw": 560
+    },
+    {
+     "t": 44.1,
+     "bg": "pur",
+     "kind": "list",
+     "top": "Quem ganha com o 5G?",
+     "items": [
+      "Acionistas da Huawei",
+      "Acionistas da Nokia",
+      "Acionistas da Ericsson"
+     ],
+     "times": [
+      52.3,
+      55.2,
+      57.7
+     ],
+     "mark": "!",
+     "size": 32
+    },
+    {
+     "t": 59.0,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "x",
+     "lines": [
+      "Sem ideias novas,",
+      "a pessoa é demitida"
+     ],
+     "size": 48
+    },
+    {
+     "t": 66.3,
+     "bg": "night",
+     "kind": "icon",
+     "icon": "people",
+     "lines": [
+      "O convidado conhece",
+      "inúmeros casos assim"
+     ],
+     "size": 46,
+     "sub": "no instituto de pesquisa onde trabalha",
+     "subw": 640
+    },
+    {
+     "t": 74.5,
+     "bg": "pur",
+     "kind": "icon",
+     "icon": "money",
+     "lines": [
+      "Ideias que fizeram",
+      "a empresa ganhar milhões"
+     ],
+     "size": 44,
+     "sub": "até pararem de criar",
+     "subw": 440
+    },
+    {
+     "t": 88.5,
+     "bg": "cream",
+     "kind": "quote",
+     "lines": [
+      "Quem ganha são os",
+      "proprietários, não quem",
+      "desenvolve ou cria"
+     ],
+     "size": 44,
+     "hl": [
+      178,
+      19,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-pesquisa-publica-patente",
+   "start": 879.1,
+   "end": 977.2,
+   "segs_file": "/tmp/n1/seg/c6.json",
+   "scenes": [
+    {
+     "t": 0,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "book",
+     "lines": [
+      "Grandes descobertas",
+      "nascem na universidade",
+      "pública"
+     ],
+     "size": 44
+    },
+    {
+     "t": 7.1,
+     "bg": "pur",
+     "kind": "icon",
+     "icon": "scale",
+     "lines": [
+      "Pesquisa é incerta:",
+      "empresa não arrisca"
+     ],
+     "size": 46,
+     "sub": "ninguém sabe se vai dar certo",
+     "subw": 560
+    },
+    {
+     "t": 22.7,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "people",
+     "lines": [
+      "Quem paga?",
+      "Todos nós"
+     ],
+     "size": 60
+    },
+    {
+     "t": 26.9,
+     "bg": "red",
+     "kind": "icon",
+     "icon": "bank",
+     "lines": [
+      "Deu certo? A empresa",
+      "chega e se apossa"
+     ],
+     "size": 46,
+     "sub": "tem capital, não desenvolveu nada",
+     "subw": 600
+    },
+    {
+     "t": 32.8,
+     "bg": "night",
+     "kind": "icon",
+     "icon": "people",
+     "lines": [
+      "Quem desenvolveu",
+      "continuou na universidade"
+     ],
+     "size": 44
+    },
+    {
+     "t": 44.5,
+     "bg": "pur",
+     "kind": "icon",
+     "icon": "money",
+     "lines": [
+      "Professor entra e sai",
+      "com a mesma remuneração"
+     ],
+     "size": 44,
+     "sub": "só um pequeno plus de carreira",
+     "subw": 560
+    },
+    {
+     "t": 57.4,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "book",
+     "lines": [
+      "Pesquisadora brasileira",
+      "descobre proteína"
+     ],
+     "size": 46,
+     "sub": "extraída da placenta",
+     "subw": 440
+    },
+    {
+     "t": 75.4,
+     "bg": "night",
+     "kind": "versus",
+     "top": "Teste citado pelo convidado",
+     "left": {
+      "icon": "check",
+      "lines": [
+       "Com a",
+       "proteína"
+      ],
+      "big": "75%"
+     },
+     "right": {
+      "icon": "x",
+      "lines": [
+       "Sem",
+       "a proteína"
+      ],
+      "big": "15%"
+     }
+    },
+    {
+     "t": 85.7,
+     "bg": "red",
+     "kind": "icon",
+     "icon": "scissors",
+     "lines": [
+      "Brasil não conseguiu",
+      "nem patentear"
+     ],
+     "size": 46,
+     "sub": "recursos públicos foram cortados",
+     "subw": 600
+    },
+    {
+     "t": 91.7,
+     "bg": "night",
+     "kind": "icon",
+     "icon": "building",
+     "lines": [
+      "Patente fica com",
+      "empresas internacionais"
+     ],
+     "size": 46
+    }
+   ]
+  },
+  {
+   "id": "c7-paises-sede",
+   "start": 1228.6,
+   "end": 1336.8,
+   "segs_file": "/tmp/n1/seg/c7.json",
+   "scenes": [
+    {
+     "t": 0,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "scale",
+     "lines": [
+      "Por que Europa e EUA",
+      "vivem melhor que o Brasil?"
+     ],
+     "size": 42
+    },
+    {
+     "t": 9.5,
+     "bg": "cream",
+     "kind": "quote",
+     "lines": [
+      "A resposta liberal:",
+      "“lá tem menos corrupção”"
+     ],
+     "size": 44,
+     "hl": [
+      178,
+      19,
+      44
+     ],
+     "sub": "superficial, diz o convidado"
+    },
+    {
+     "t": 19.5,
+     "bg": "pur",
+     "kind": "icon",
+     "icon": "building",
+     "lines": [
+      "Empresas atuam no",
+      "mundo todo"
+     ],
+     "size": 48,
+     "sub": "o excedente volta ao país-sede",
+     "subw": 560
+    },
+    {
+     "t": 28.4,
+     "bg": "night",
+     "kind": "list",
+     "top": "Empresas do país-sede",
+     "items": [
+      "Novartis · Suíça",
+      "Volkswagen · Alemanha",
+      "Boeing · EUA",
+      "Airbus · França"
+     ],
+     "times": [
+      28.9,
+      31.7,
+      34.0,
+      36.0
+     ],
+     "mark": "check",
+     "size": 32
+    },
+    {
+     "t": 46.3,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "money",
+     "lines": [
+      "O excedente é o lucro",
+      "e vai para a sede"
+     ],
+     "size": 46
+    },
+    {
+     "t": 51.5,
+     "bg": "pur",
+     "kind": "icon",
+     "icon": "book",
+     "lines": [
+      "Na sede ficam o",
+      "segredo tecnológico",
+      "e os novos projetos"
+     ],
+     "size": 46
+    },
+    {
+     "t": 60.4,
+     "bg": "night",
+     "kind": "icon",
+     "icon": "scale",
+     "lines": [
+      "Abrir empresas em",
+      "outros países é problema?"
+     ],
+     "size": 44,
+     "sub": "para o capitalismo, nenhum",
+     "subw": 520
+    },
+    {
+     "t": 71.4,
+     "bg": "red",
+     "kind": "icon",
+     "icon": "down",
+     "lines": [
+      "Sem capital próprio,",
+      "o Brasil corre atrás"
+     ],
+     "size": 46,
+     "sub": "de quem traz capital para cá",
+     "subw": 560
+    },
+    {
+     "t": 83.4,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "building",
+     "lines": [
+      "Sem semicondutor:",
+      "ajoelhar para Taiwan"
+     ],
+     "size": 46,
+     "sub": "pedir uma fábrica no Brasil",
+     "subw": 560
+    },
+    {
+     "t": 97.9,
+     "bg": "pur",
+     "kind": "icon",
+     "icon": "up",
+     "lines": [
+      "Quem quer se desenvolver",
+      "precisa entrar nos",
+      "ramos-chave"
+     ],
+     "size": 42
+    },
+    {
+     "t": 105.2,
+     "bg": "red",
+     "kind": "icon",
+     "icon": "x",
+     "lines": [
+      "E o Brasil não está",
+      "em nenhum"
+     ],
+     "size": 50,
+     "sub": "com raríssimas exceções",
+     "subw": 520,
+     "hl": [
+      244,
+      196,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c9-juros-inflacao",
+   "start": 1430.9,
+   "end": 1475.1,
+   "segs_file": "/tmp/n1/seg/c9.json",
+   "scenes": [
+    {
+     "t": 0,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "up",
+     "lines": [
+      "Juros altos:",
+      "por quê?"
+     ],
+     "size": 56
+    },
+    {
+     "t": 7.1,
+     "bg": "pur",
+     "kind": "icon",
+     "icon": "money",
+     "lines": [
+      "Menos mercadoria,",
+      "menos dinheiro circulando"
+     ],
+     "size": 44,
+     "sub": "economia estagnada",
+     "subw": 460
+    },
+    {
+     "t": 13.1,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "bank",
+     "lines": [
+      "O dinheiro entra",
+      "pelo crédito"
+     ],
+     "size": 50,
+     "sub": "juro alto = menos crédito",
+     "subw": 520
+    },
+    {
+     "t": 19.1,
+     "bg": "night",
+     "kind": "versus",
+     "top": "Pegar um empréstimo",
+     "left": {
+      "icon": "down",
+      "lines": [
+       "Juros altos",
+       "menos crédito"
+      ],
+      "big": "14%"
+     },
+     "right": {
+      "icon": "up",
+      "lines": [
+       "Juros baixos",
+       "mais crédito"
+      ],
+      "big": "2%"
+     }
+    },
+    {
+     "t": 27.1,
+     "bg": "night",
+     "kind": "icon",
+     "icon": "bank",
+     "lines": [
+      "Há várias formas de",
+      "o dinheiro entrar",
+      "na sociedade"
+     ],
+     "size": 46
+    },
+    {
+     "t": 36.8,
+     "bg": "red",
+     "kind": "icon",
+     "icon": "fire",
+     "lines": [
+      "Mais dinheiro do que",
+      "riqueza produzida",
+      "= inflação"
+     ],
+     "size": 46
+    }
+   ]
+  },
+  {
+   "id": "c10-conspiracao-contradicao",
+   "start": 1476.0,
+   "end": 1549.45,
+   "segs_file": "/tmp/n1/seg/c10.json",
+   "scenes": [
+    {
+     "t": 0,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "money",
+     "lines": [
+      "Dinheiro não nasce",
+      "das nuvens"
+     ],
+     "size": 50
+    },
+    {
+     "t": 3.5,
+     "bg": "night",
+     "kind": "icon",
+     "icon": "megaphone",
+     "lines": [
+      "Muita gente busca",
+      "uma teoria da conspiração"
+     ],
+     "size": 44
+    },
+    {
+     "t": 8.7,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "people",
+     "lines": [
+      "Se existisse um comitê",
+      "central da conspiração,",
+      "bastava pegar todo mundo"
+     ],
+     "size": 40
+    },
+    {
+     "t": 17.8,
+     "bg": "pur",
+     "kind": "icon",
+     "icon": "building",
+     "lines": [
+      "Marxismo: o problema é",
+      "a forma como a sociedade",
+      "se estrutura"
+     ],
+     "size": 40
+    },
+    {
+     "t": 32.4,
+     "bg": "night",
+     "kind": "icon",
+     "icon": "scale",
+     "lines": [
+      "Por que se acredita",
+      "em conspiração?"
+     ],
+     "size": 46,
+     "sub": "as pessoas percebem a contradição",
+     "subw": 600
+    },
+    {
+     "t": 39.4,
+     "bg": "night",
+     "kind": "versus",
+     "top": "A contradição",
+     "left": {
+      "icon": "up",
+      "lines": [
+       "A sociedade",
+       "se desenvolve"
+      ],
+      "big": "AVANÇA"
+     },
+     "right": {
+      "icon": "down",
+      "lines": [
+       "A vida fica",
+       "cada vez pior"
+      ],
+      "big": "PIORA"
+     }
+    },
+    {
+     "t": 54.3,
+     "bg": "red",
+     "kind": "icon",
+     "icon": "fire",
+     "lines": [
+      "Epidemia de",
+      "adoecimento mental"
+     ],
+     "size": 50,
+     "sub": "insegurança generalizada",
+     "subw": 520
+    },
+    {
+     "t": 62.8,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "clock",
+     "lines": [
+      "Você não sabe como",
+      "será seu futuro",
+      "nem se mantém o emprego"
+     ],
+     "size": 42
+    }
+   ]
+  },
+  {
+   "id": "c11-commodities-dolar",
+   "start": 1606.9,
+   "end": 1681.6,
+   "segs_file": "/tmp/n1/seg/c11.json",
+   "scenes": [
+    {
+     "t": 0,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "money",
+     "lines": [
+      "Comprar em dólar",
+      "exige ter dólar"
+     ],
+     "size": 48,
+     "sub": "como o país consegue?",
+     "subw": 460
+    },
+    {
+     "t": 7.7,
+     "bg": "pur",
+     "kind": "list",
+     "top": "O Brasil exporta:",
+     "items": [
+      "Agronegócio",
+      "Mineração",
+      "Petróleo"
+     ],
+     "times": [
+      9.2,
+      10.7,
+      12.2
+     ],
+     "mark": "check",
+     "size": 36
+    },
+    {
+     "t": 13.6,
+     "bg": "night",
+     "kind": "stat",
+     "top": "Mais de",
+     "value": 90,
+     "fmt": "{}%",
+     "size": 230,
+     "label": "da exportação brasileira",
+     "sub": "agro, mineração e petróleo",
+     "subw": 560
+    },
+    {
+     "t": 18.1,
+     "bg": "red",
+     "kind": "icon",
+     "icon": "down",
+     "lines": [
+      "Agro: produto de",
+      "baixo valor agregado"
+     ],
+     "size": 46,
+     "sub": "produto barato",
+     "subw": 360
+    },
+    {
+     "t": 30.0,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "up",
+     "lines": [
+      "Para compensar:",
+      "produzir mais, e mais,",
+      "e mais"
+     ],
+     "size": 46
+    },
+    {
+     "t": 36.6,
+     "bg": "pur",
+     "kind": "icon",
+     "icon": "building",
+     "lines": [
+      "O país importa o que",
+      "tem alto valor agregado"
+     ],
+     "size": 44
+    },
+    {
+     "t": 40.6,
+     "bg": "night",
+     "kind": "icon",
+     "icon": "scale",
+     "lines": [
+      "A balança comercial",
+      "está cada vez mais tensa"
+     ],
+     "size": 44,
+     "sub": "antes favorável, com o boom",
+     "subw": 560
+    },
+    {
+     "t": 47.1,
+     "bg": "red",
+     "kind": "icon",
+     "icon": "x",
+     "lines": [
+      "Empresas estrangeiras",
+      "jogam o capital para fora"
+     ],
+     "size": 44,
+     "hl": [
+      244,
+      196,
+      0
+     ]
+    },
+    {
+     "t": 59.1,
+     "bg": "night",
+     "kind": "icon",
+     "icon": "clock",
+     "lines": [
+      "Se não mudarmos a",
+      "cadeia produtiva..."
+     ],
+     "size": 50
+    },
+    {
+     "t": 67.1,
+     "bg": "red",
+     "kind": "icon",
+     "icon": "down",
+     "lines": [
+      "País sem futuro,",
+      "a situação piora"
+     ],
+     "size": 50,
+     "sub": "segundo o convidado",
+     "subw": 460,
+     "hl": [
+      244,
+      196,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c12-real-dolar",
+   "start": 1681.7,
+   "end": 1758.4,
+   "segs_file": "/tmp/n1/seg/c12.json",
+   "scenes": [
+    {
+     "t": 0,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "people",
+     "lines": [
+      "Como o celular",
+      "importado se liga",
+      "ao dólar?"
+     ],
+     "size": 50
+    },
+    {
+     "t": 13.9,
+     "bg": "pur",
+     "kind": "icon",
+     "icon": "bank",
+     "lines": [
+      "Importar exige",
+      "comprar dólar"
+     ],
+     "size": 50,
+     "sub": "a lojinha usa um intermediário",
+     "subw": 560
+    },
+    {
+     "t": 28.3,
+     "bg": "night",
+     "kind": "icon",
+     "icon": "money",
+     "lines": [
+      "A transação já é",
+      "convertida em dólar"
+     ],
+     "size": 46,
+     "sub": "pelas instituições financeiras",
+     "subw": 560
+    },
+    {
+     "t": 39.1,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "money",
+     "lines": [
+      "Comprar em dólar =",
+      "trocar real por dólar"
+     ],
+     "size": 46
+    },
+    {
+     "t": 44.4,
+     "bg": "red",
+     "kind": "icon",
+     "icon": "down",
+     "lines": [
+      "Sem troca no sentido",
+      "contrário, o real",
+      "se desvaloriza"
+     ],
+     "size": 44
+    },
+    {
+     "t": 50.7,
+     "bg": "dark",
+     "kind": "icon",
+     "icon": "fire",
+     "lines": [
+      "Todos querem dólar,",
+      "ninguém quer real"
+     ],
+     "size": 48,
+     "sub": "o que acontece na Argentina",
+     "subw": 540
+    },
+    {
+     "t": 67.3,
+     "bg": "pur",
+     "kind": "icon",
+     "icon": "scale",
+     "lines": [
+      "Para compensar:",
+      "demandar reais"
+     ],
+     "size": 50,
+     "sub": "comprando de empresa brasileira",
+     "subw": 600
+    }
+   ]
+  }
+ ]
+}
