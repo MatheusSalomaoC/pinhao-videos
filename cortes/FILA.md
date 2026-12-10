@@ -8,4 +8,4 @@ Estado: pronto = ainda não agendado | agendado = no Buffer | enviado = já publ
 | corte6-bpc-informalidade.mp4 | 58 s (estendido) | pronto (sugerido para 10/12, 21h) |
 | corte7-bpc-recadastramento.mp4 | 128 s (estendido) | pronto |
 
-Estoque de cortes prontos: 3 (depois dos 2 de hoje, sobra 1: faltam cortes para 11/12)
+Estoque de cortes prontos: 1 (depois dos 2 de hoje, sobra 1: faltam cortes para 11/12)
