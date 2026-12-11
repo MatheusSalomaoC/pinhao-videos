@@ -2,11 +2,7 @@
 
 Estado: pronto = ainda não agendado | agendado = no Buffer | enviado = já publicado (pode apagar o .mp4)
 
-## Jones Manoel (com autorização do autor)
-
-| Arquivo | Duração | Estado |
-|---|---|---|
-| corte7-bpc-recadastramento.mp4 | 128 s | pronto |
+Decisão do editor (11/12): os cortes antigos (Jones Manoel e Flow Podcast) só cobrem 12/12 e 13/12; a partir de 14/12 os cortes saem do nosso próprio vídeo longo (o editor envia o MP4 e o link do YouTube toda manhã; 3 cortes por dia).
 
 ## Gustavo Machado, Flow Podcast (editor confirmou autorização em 10/12; textos em roteiros/2026-12-10-cortes-gustavo-machado.md)
 
@@ -16,10 +12,9 @@ Estado: pronto = ainda não agendado | agendado = no Buffer | enviado = já publ
 | corte-gm2-ia-contra-trabalhadores.mp4 | 103 s | agendado 11/12 (IG 11h30, FB 12h, TT 15h) |
 | corte-gm3-quem-fica-com-invencao.mp4 | 95 s | pronto |
 | corte-gm4-pesquisa-publica-patente.mp4 | 98 s | pronto |
-| corte-gm5-paises-sede.mp4 | 108 s | pronto |
-| corte-gm6-juros-inflacao.mp4 | 44 s | pronto |
 | corte-gm7-conspiracao-contradicao.mp4 | 73 s | pronto |
 | corte-gm8-commodities-dolar.mp4 | 75 s | pronto |
-| corte-gm9-real-dolar.mp4 | 77 s | pronto |
 
-Estoque de cortes prontos: 8 (atualizado em 11/12; os 2 de hoje, gm1 e gm2, já estão agendados; cobre 4 dias com 2 por dia)
+Apagados em 11/12 por decisão do editor: corte7 (Jones Manoel, BPC), gm5, gm6 e gm9 (fonte editável continua em ferramentas/).
+
+Estoque de cortes prontos: 4 (atualizado em 11/12; 1 corte por dia em 12/12 e 13/12 usa 2 e sobram 2 de reserva)
