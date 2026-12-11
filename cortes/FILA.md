@@ -12,9 +12,7 @@ Decisão do editor (11/12): os cortes antigos (Jones Manoel e Flow Podcast) só 
 | corte-gm2-ia-contra-trabalhadores.mp4 | 103 s | agendado 11/12 (IG 11h30, FB 12h, TT 15h) |
 | corte-gm3-quem-fica-com-invencao.mp4 | 95 s | pronto |
 | corte-gm4-pesquisa-publica-patente.mp4 | 98 s | pronto |
-| corte-gm7-conspiracao-contradicao.mp4 | 73 s | pronto |
-| corte-gm8-commodities-dolar.mp4 | 75 s | pronto |
 
-Apagados em 11/12 por decisão do editor: corte7 (Jones Manoel, BPC), gm5, gm6 e gm9 (fonte editável continua em ferramentas/).
+Apagados em 11/12 por decisão do editor: corte7 (Jones Manoel, BPC), gm5, gm6, gm7, gm8 e gm9 (fonte editável continua em ferramentas/).
 
-Estoque de cortes prontos: 4 (atualizado em 11/12; 1 corte por dia em 12/12 e 13/12 usa 2 e sobram 2 de reserva)
+Estoque de cortes prontos: 2 (gm3 em 12/12 e gm4 em 13/12; 1 por dia). A partir de 14/12 os cortes saem do nosso próprio vídeo longo.
