@@ -6,8 +6,6 @@ Estado: pronto = ainda não agendado | agendado = no Buffer | enviado = já publ
 
 | Arquivo | Duração | Estado |
 |---|---|---|
-| corte1-tempo-livre.mp4 | 48 s | agendado 10/12 (IG 11h30, FB 12h, TT 15h) |
-| corte6-bpc-informalidade.mp4 | 58 s | agendado 10/12 (IG 21h, FB 21h30, TT 22h) |
 | corte7-bpc-recadastramento.mp4 | 128 s | pronto |
 
 ## Gustavo Machado, Flow Podcast (editor confirmou autorização em 10/12; textos em roteiros/2026-12-10-cortes-gustavo-machado.md)
@@ -24,4 +22,4 @@ Estado: pronto = ainda não agendado | agendado = no Buffer | enviado = já publ
 | corte-gm8-commodities-dolar.mp4 | 75 s | pronto |
 | corte-gm9-real-dolar.mp4 | 77 s | pronto |
 
-Estoque de cortes prontos: 8 (cobre 4 dias com 2 por dia; sem aviso por enquanto)
+Estoque de cortes prontos: 8 (atualizado em 11/12; os 2 de hoje, gm1 e gm2, já estão agendados; cobre 4 dias com 2 por dia)
