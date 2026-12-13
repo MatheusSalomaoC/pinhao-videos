@@ -5,9 +5,9 @@
 - nº 1 (10/12/2026): meios de produção
 - nº 2 (11/12/2026): salário e força de trabalho
 - nº 3 (12/12/2026): mais-valia
+- nº 4 (13/12/2026): exploração (grau de exploração / taxa de mais-valia)
 
 ## Fila de sugestões (número e data previstos)
-- nº 4 (13/12): exploração (a taxa de mais-valia em linguagem simples)
 - nº 5 (14/12): jornada de trabalho
 - nº 6: burguesia
 - nº 7: luta de classes
