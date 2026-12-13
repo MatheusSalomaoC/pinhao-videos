@@ -83,8 +83,11 @@ def titulo(d, txt, y, cor, size=92, maxw=960, x=60):
     return bloco(d, x, y, txt, anton(size), cor, maxw, gap=1.12) + 36
 
 
+NUM = 3
+
+
 def faixa_topo(im, d, cor_texto, escuro=False):
-    d.text((60, 56), 'PÍLULA VERMELHA · Nº 3', font=anton(34), fill=cor_texto)
+    d.text((60, 56), f'PÍLULA VERMELHA · Nº {NUM}', font=anton(34), fill=cor_texto)
     d.rectangle([60, 108, 260, 114], fill=AMARELO if escuro else VERM)
 
 
@@ -137,7 +140,7 @@ slides.append(im)
 
 # 4 O QUE É MAIS-VALIA
 im, d = base(VERM)
-d.text((60, 56), 'PÍLULA VERMELHA · Nº 3', font=anton(34), fill=AMARELO)
+d.text((60, 56), f'PÍLULA VERMELHA · Nº {NUM}', font=anton(34), fill=AMARELO)
 d.rectangle([60, 108, 260, 114], fill=AMARELO)
 y = titulo(d, 'ISSO É A MAIS-VALIA', 170, CREME_CL, size=110)
 y = bloco(d, 60, y + 30, 'É o valor que o trabalhador cria além do que recebe de salário. Ele produz, mas essa parte não é paga.', gel(54, 'Medium'), CREME_CL, 960)
