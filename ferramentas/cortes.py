@@ -211,7 +211,7 @@ def build(cfg, segs, outdir, check=False):
         rr(d, [20, 22, 380, 70], 24, fill=DARK); tx(d, 200, 46, 'CORTE · PINHÃO VERMELHO', 19, YEL)
         draw_caption(d, t, chunks)
         rr(d, [VX - 8, VY - 8, VX + VW + 8, VY + VH + 8], 14, fill=YEL)
-        rr(d, [20, 1214, 700, 1268], 20, fill=DARK); tx(d, 360, 1230, cfg['foot'], 17, CREAM); tx(d, 360, 1252, 'Animação gerada com IA · Pinhão Vermelho', 17, CREAM)
+        rr(d, [20, 1214, 700, 1268], 20, fill=DARK); tx(d, 360, 1230, cfg['foot'], 17, CREAM); tx(d, 360, 1252, 'Pinhão Vermelho', 17, CREAM)
         return im.resize((W, H), Image.LANCZOS)
     if check:
         sheet = Image.new('RGB', (1800, 1280)); pts = cfg.get('check') or [s['t'] + 1.6 for s in scenes][:10]
