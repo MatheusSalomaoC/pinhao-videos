@@ -8,10 +8,10 @@ Decisão do editor (11/12): os cortes antigos (Jones Manoel e Flow Podcast) só 
 
 | Arquivo | Duração | Estado |
 |---|---|---|
-| corte-gm4-pesquisa-publica-patente.mp4 | 98 s | pronto |
+| (nenhum) | - | - |
 
 Apagados em 11/12 por decisão do editor: corte7 (Jones Manoel, BPC), gm5, gm6, gm7, gm8 e gm9 (fonte editável continua em ferramentas/).
 
-Enviados e apagados em 12/12: gm1 e gm2. Enviado e apagado em 13/12: gm3.
+Enviados e apagados em 12/12: gm1 e gm2. Enviado e apagado em 13/12: gm3. Publicado em 13/12 e apagado em 14/12: gm4.
 
-Estoque de cortes prontos: 1 (gm4, para 13/12). Para 14/12 faltam 3: os cortes saem do nosso próprio vídeo longo.
+Estoque de cortes prontos: 0. Para 14/12 e 15/12 faltam 3 por dia: os cortes saem do nosso próprio vídeo longo.

@@ -6,10 +6,10 @@
 - nº 2 (11/12/2026): salário e força de trabalho
 - nº 3 (12/12/2026): mais-valia
 - nº 4 (13/12/2026): exploração (grau de exploração / taxa de mais-valia)
+- nº 5 (14/12/2026): jornada de trabalho
 
 ## Fila de sugestões (número e data previstos)
-- nº 5 (14/12): jornada de trabalho
-- nº 6: burguesia
+- nº 6 (15/12): burguesia
 - nº 7: luta de classes
 - nº 8: sindicato
 - nº 9: direitos trabalhistas
