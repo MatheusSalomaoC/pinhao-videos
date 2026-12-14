@@ -8,12 +8,12 @@ Decisão do editor (11/12): os cortes antigos (Jones Manoel e Flow Podcast) só 
 
 | Arquivo | Duração | Estado |
 |---|---|---|
-| 2026-12-14-corte-1-rompimento.mp4 | 43 s | pronto |
-| 2026-12-14-corte-2-lama-chega-ao-es.mp4 | 45 s | pronto |
-| 2026-12-14-corte-3-acordo-170-bilhoes.mp4 | 46 s | pronto |
-| 2026-12-15-corte-1-ninguem-foi-condenado.mp4 | 54 s | pronto |
-| 2026-12-15-corte-2-justica-inglesa.mp4 | 42 s | pronto |
-| 2026-12-15-corte-3-quem-pagou.mp4 | 48 s | pronto |
+| 2026-12-14-corte-1-rompimento.mp4 | 43 s | agendado |
+| 2026-12-14-corte-2-lama-chega-ao-es.mp4 | 45 s | agendado |
+| 2026-12-14-corte-3-acordo-170-bilhoes.mp4 | 46 s | agendado |
+| 2026-12-15-corte-1-ninguem-foi-condenado.mp4 | 54 s | agendado |
+| 2026-12-15-corte-2-justica-inglesa.mp4 | 42 s | agendado |
+| 2026-12-15-corte-3-quem-pagou.mp4 | 48 s | agendado |
 
 ## Gustavo Machado, Flow Podcast (editor confirmou autorização em 10/12; textos em roteiros/2026-12-10-cortes-gustavo-machado.md)
 
@@ -25,4 +25,4 @@ Apagados em 11/12 por decisão do editor: corte7 (Jones Manoel, BPC), gm5, gm6, 
 
 Enviados e apagados em 12/12: gm1 e gm2. Enviado e apagado em 13/12: gm3. Publicado em 13/12 e apagado em 14/12: gm4.
 
-Estoque de cortes prontos: 6 (3 para 14/12 e 3 para 15/12).
+Cortes de 14/12 e 15/12 agendados no Buffer em 14/12.
