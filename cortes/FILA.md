@@ -8,9 +8,6 @@ Decisão do editor (11/12): os cortes antigos (Jones Manoel e Flow Podcast) só 
 
 | Arquivo | Duração | Estado |
 |---|---|---|
-| 2026-12-14-corte-1-rompimento.mp4 | 43 s | agendado |
-| 2026-12-14-corte-2-lama-chega-ao-es.mp4 | 45 s | agendado |
-| 2026-12-14-corte-3-acordo-170-bilhoes.mp4 | 46 s | agendado |
 | 2026-12-15-corte-1-ninguem-foi-condenado.mp4 | 54 s | pronto |
 | 2026-12-15-corte-2-justica-inglesa.mp4 | 42 s | pronto |
 | 2026-12-15-corte-3-quem-pagou.mp4 | 48 s | pronto |
@@ -25,4 +22,4 @@ Apagados em 11/12 por decisão do editor: corte7 (Jones Manoel, BPC), gm5, gm6, 
 
 Enviados e apagados em 12/12: gm1 e gm2. Enviado e apagado em 13/12: gm3. Publicado em 13/12 e apagado em 14/12: gm4.
 
-Cortes de 14/12 agendados; os de 15/12 estão como rascunho no Buffer (agendar em 15/12).
+Cortes de 14/12 enviados e apagados em 15/12. Os de 15/12 estão como rascunho no Buffer: hoje (15/12) entra 1 (corte A); os outros 2 ficam para 16/12.

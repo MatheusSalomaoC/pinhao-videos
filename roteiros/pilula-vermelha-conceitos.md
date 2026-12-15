@@ -7,11 +7,11 @@
 - nº 3 (12/12/2026): mais-valia
 - nº 4 (13/12/2026): exploração (grau de exploração / taxa de mais-valia)
 - nº 5 (14/12/2026): jornada de trabalho
+- nº 6 (15/12/2026): burguesia
 
 ## Fila de sugestões (número e data previstos)
-- nº 6 (15/12): burguesia
-- nº 7: luta de classes
-- nº 8: sindicato
+- nº 7 (16/12): luta de classes
+- nº 8 (17/12, quinta, com carrossel): sindicato
 - nº 9: direitos trabalhistas
 - nº 10: exército industrial de reserva (desemprego)
 - nº 11: reforma agrária
