@@ -23,3 +23,6 @@ Apagados em 11/12 por decisão do editor: corte7 (Jones Manoel, BPC), gm5, gm6, 
 Enviados e apagados em 12/12: gm1 e gm2. Enviado e apagado em 13/12: gm3. Publicado em 13/12 e apagado em 14/12: gm4.
 
 Cortes de 14/12 enviados e apagados em 15/12. Os de 15/12 estão como rascunho no Buffer: hoje (15/12) entra 1 (corte A); os outros 2 ficam para 16/12.
+
+Atualização 16/12: os 3 cortes de 15/12 seguem 'pronto' (no Buffer só há rascunhos, nenhum enviado). Previsão: corte-1 e corte-2 hoje (16/12); corte-3 na quinta (17/12). Sexta (18/12) sem estoque.
+Apagados em 16/12: fila/ (notícia do orçamento e Pílula nº 6, já enviadas com stories) e carrosseis/2026-12-15.
