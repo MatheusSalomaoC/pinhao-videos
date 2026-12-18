@@ -1,6 +1,6 @@
 # Pacote de 18/12/2026 (sexta) — notícia do piso de Vitória + Pílula nº 9 + carrossel
 
-Estado (18/12 tarde): Pílula nº 9 + carrossel + stories APROVADOS pelo gerente e AGENDADOS (3 ajustes do Professor aplicados no carrossel). NOTÍCIA DO PISO EM ESPERA: o gerente precisa regravar 3 frases do áudio (parecer do Professor, 18/12) e o Programador precisa publicar a matéria corrigida no site. Só então agendar, em novos horários.
+Estado (18/12 ~14h35): Pílula nº 9 + carrossel + stories AGENDADOS. NOTÍCIA DO PISO AGENDADA (IG 17:00 reel, 17:10 story; FB 17:15 reel, 17:25 story; TT 17:30). DECISÃO DO GERENTE: o áudio NÃO foi regravado e mantém as 3 imprecisões apontadas pelo Professor (frase 1 sem "parte dos"; frase 4 "segundo a matéria" em vez de "segundo a prefeitura"; frase 6 "ainda vai à Câmara / não há prazo"); o gerente analisa depois e apaga à mão se achar erro crasso. Texto na tela e rodapé corrigidos (Prefeitura de Vitória / Jornal do Norte, "parte dos servidores", "depende da Câmara"). Legendas já corrigidas.
 Selo de IA desligado (decisão de 17/12): sem "(Conteúdo gerado com IA)" nas legendas e no WhatsApp; `isAiGenerated` falso no Buffer.
 
 ## Arquivos
@@ -27,7 +27,7 @@ Vitória quer criar piso de R$ 2,2 mil para parte dos servidores de 40 horas �
 Segundo a prefeitura, a prefeita Cris Samorini (PP) anunciou um projeto de lei que garante complemento a quem ganha menos que isso nos Grupos I e II (Subgrupo A) do plano de cargos e na saúde (Grupo I), com efeitos a partir de 01/01/2027. Mais de 156 servidores seriam beneficiados.
 Atenção: por enquanto é só anúncio. O projeto depende da Câmara, sem prazo de votação divulgado, e o piso só vale se for aprovado.
 Você conhece servidor que ganha menos? Manda para ele 👇
-Notícia completa em www.pinhaovermelho.com.br.
+Notícia completa: https://pinhaovermelho.com.br/n/20261217-prefeitura-de-vitoria-anuncia-piso-de-r-2-2-m.html
 #Vitória #ServidoresPúblicos #PisoSalarial #EspíritoSanto #ClasseTrabalhadora #PinhãoVermelho
 Segue @pinhaovermelho
 
@@ -37,7 +37,7 @@ TikTok: Vitória propõe piso de R$ 2,2 mil para parte dos servidores de 40 h �
 ### YouTube Short (o gerente posta)
 Título: Vitória propõe piso de R$ 2,2 mil para parte dos servidores de 40 horas
 Descrição:
-Segundo a prefeitura, a prefeita Cris Samorini (PP) anunciou projeto de lei que cria piso de R$ 2,2 mil para parte dos servidores municipais de 40 horas semanais (Grupos I e II, Subgrupo A, e saúde do Grupo I), com complemento a partir de 01/01/2027. Mais de 156 servidores seriam beneficiados. Depende da Câmara, sem prazo de votação divulgado. Notícia completa: [LINK DA MATÉRIA NO SITE, quando publicada]
+Segundo a prefeitura, a prefeita Cris Samorini (PP) anunciou projeto de lei que cria piso de R$ 2,2 mil para parte dos servidores municipais de 40 horas semanais (Grupos I e II, Subgrupo A, e saúde do Grupo I), com complemento a partir de 01/01/2027. Mais de 156 servidores seriam beneficiados. Depende da Câmara, sem prazo de votação divulgado. Notícia completa: https://pinhaovermelho.com.br/n/20261217-prefeitura-de-vitoria-anuncia-piso-de-r-2-2-m.html
 Siga o Pinhão Vermelho.
 Tags: vitória, servidores públicos, piso salarial, cris samorini, prefeitura de vitória, espírito santo, classe trabalhadora, pinhão vermelho
 Caixa "conteúdo alterado ou sintético": o gerente decide. Não é conteúdo para crianças.
@@ -46,7 +46,7 @@ Caixa "conteúdo alterado ou sintético": o gerente decide. Não é conteúdo pa
 💰 *Vitória propõe piso de R$ 2,2 mil para parte dos servidores de 40 horas*
 Segundo a prefeitura, quem ganha menos nesses grupos recebe complemento a partir de *01/01/2027*. Mais de *156 servidores* seriam beneficiados.
 Atenção: *é só anúncio*; depende da Câmara, sem prazo de votação divulgado.
-Notícia completa: [LINK DA MATÉRIA NO SITE, quando publicada]
+Notícia completa: https://pinhaovermelho.com.br/n/20261217-prefeitura-de-vitoria-anuncia-piso-de-r-2-2-m.html
 
 ## 2) PÍLULA VERMELHA nº 9 — direitos trabalhistas
 Instagram:
