@@ -1,6 +1,6 @@
 # Pacote de 18/12/2026 (sexta) — notícia do piso de Vitória + Pílula nº 9 + carrossel
 
-Estado: PRONTO, NADA AGENDADO (aguarda aprovação do gerente; notícia só vai ao ar depois da matéria publicada no site).
+Estado (18/12 tarde): Pílula nº 9 + carrossel + stories APROVADOS pelo gerente e AGENDADOS (3 ajustes do Professor aplicados no carrossel). NOTÍCIA DO PISO EM ESPERA: o gerente precisa regravar 3 frases do áudio (parecer do Professor, 18/12) e o Programador precisa publicar a matéria corrigida no site. Só então agendar, em novos horários.
 Selo de IA desligado (decisão de 17/12): sem "(Conteúdo gerado com IA)" nas legendas e no WhatsApp; `isAiGenerated` falso no Buffer.
 
 ## Arquivos
@@ -21,38 +21,38 @@ Selo de IA desligado (decisão de 17/12): sem "(Conteúdo gerado com IA)" nas le
 Totais por canal hoje: IG 6, FB 6, TT 3. Buffer hoje: 0 agendados.
 Se a matéria do piso só sair no site à noite, a notícia vira para amanhã 11:00/11:15/12:30.
 
-## 1) NOTÍCIA — Vitória propõe piso de R$ 2,2 mil para servidores de 40 horas
+## 1) NOTÍCIA (EM ESPERA: áudio a regravar + matéria a publicar) — Vitória propõe piso de R$ 2,2 mil para parte dos servidores de 40 horas
 Instagram:
-Vitória quer criar piso de R$ 2,2 mil para servidores de 40 horas 💰
-Segundo a Folha Vitória, a prefeita Cris Samorini (PP) anunciou um projeto de lei que garante complemento a quem ganha menos que isso, com efeitos a partir de 01/01/2027. Mais de 156 servidores seriam beneficiados.
-Atenção: por enquanto é só anúncio. Não há prazo de votação, e o piso só vale se o projeto for aprovado.
+Vitória quer criar piso de R$ 2,2 mil para parte dos servidores de 40 horas 💰
+Segundo a prefeitura, a prefeita Cris Samorini (PP) anunciou um projeto de lei que garante complemento a quem ganha menos que isso nos Grupos I e II (Subgrupo A) do plano de cargos e na saúde (Grupo I), com efeitos a partir de 01/01/2027. Mais de 156 servidores seriam beneficiados.
+Atenção: por enquanto é só anúncio. O projeto depende da Câmara, sem prazo de votação divulgado, e o piso só vale se for aprovado.
 Você conhece servidor que ganha menos? Manda para ele 👇
 Notícia completa em www.pinhaovermelho.com.br.
 #Vitória #ServidoresPúblicos #PisoSalarial #EspíritoSanto #ClasseTrabalhadora #PinhãoVermelho
 Segue @pinhaovermelho
 
 Facebook: mesmo texto; última linha "Segue o Pinhão Vermelho".
-TikTok: Vitória propõe piso de R$ 2,2 mil para servidor de 40 h 💰 É só anúncio, ainda precisa da Câmara. Conhece alguém? Segue @pinhaovermelho #Vitória #Servidores #PinhãoVermelho
+TikTok: Vitória propõe piso de R$ 2,2 mil para parte dos servidores de 40 h 💰 É só anúncio, depende da Câmara. Conhece alguém? Segue @pinhaovermelho #Vitória #Servidores #PinhãoVermelho
 
 ### YouTube Short (o gerente posta)
-Título: Vitória propõe piso de R$ 2,2 mil para servidores de 40 horas
+Título: Vitória propõe piso de R$ 2,2 mil para parte dos servidores de 40 horas
 Descrição:
-Segundo a Folha Vitória, a prefeita Cris Samorini (PP) anunciou projeto de lei que cria piso de R$ 2,2 mil para servidores municipais de 40 horas semanais, com complemento da prefeitura a partir de 01/01/2027. Mais de 156 servidores seriam beneficiados. Sem prazo de votação. Notícia completa: [LINK DA MATÉRIA NO SITE, quando publicada]
+Segundo a prefeitura, a prefeita Cris Samorini (PP) anunciou projeto de lei que cria piso de R$ 2,2 mil para parte dos servidores municipais de 40 horas semanais (Grupos I e II, Subgrupo A, e saúde do Grupo I), com complemento a partir de 01/01/2027. Mais de 156 servidores seriam beneficiados. Depende da Câmara, sem prazo de votação divulgado. Notícia completa: [LINK DA MATÉRIA NO SITE, quando publicada]
 Siga o Pinhão Vermelho.
 Tags: vitória, servidores públicos, piso salarial, cris samorini, prefeitura de vitória, espírito santo, classe trabalhadora, pinhão vermelho
 Caixa "conteúdo alterado ou sintético": o gerente decide. Não é conteúdo para crianças.
 
 ### WhatsApp (canal e grupo)
-💰 *Vitória propõe piso de R$ 2,2 mil para servidores de 40 horas*
-Segundo a Folha Vitória, quem ganha menos recebe complemento a partir de *01/01/2027*. Mais de *156 servidores* seriam beneficiados.
-Atenção: *é só anúncio*, sem prazo de votação.
+💰 *Vitória propõe piso de R$ 2,2 mil para parte dos servidores de 40 horas*
+Segundo a prefeitura, quem ganha menos nesses grupos recebe complemento a partir de *01/01/2027*. Mais de *156 servidores* seriam beneficiados.
+Atenção: *é só anúncio*; depende da Câmara, sem prazo de votação divulgado.
 Notícia completa: [LINK DA MATÉRIA NO SITE, quando publicada]
 
 ## 2) PÍLULA VERMELHA nº 9 — direitos trabalhistas
 Instagram:
 Pílula Vermelha nº 9: direitos trabalhistas 💊
-Décimo terceiro, férias e limite de jornada não caíram do céu. Segundo Marx (O Capital, livro 1, cap. 8), a limitação legal da jornada resultou de uma longa luta entre capitalistas e trabalhadores. No Brasil, a CLT é de 1943 e a Constituição de 1988 (art. 7º) garante 13º, férias com um terço a mais e jornada diária de até 8 horas. Esta semana a jornada semanal caiu para 42 horas.
-Aqui no ES: os garis de Guarapari só viram as verbas saírem depois de mais de uma semana de greve, segundo A Gazeta.
+Décimo terceiro, férias e limite de jornada não caíram do céu. Segundo Marx (O Capital, livro 1, cap. 8, seções 6 e 7), a limitação legal da jornada resultou de uma longa luta entre capitalistas e trabalhadores. No Brasil, a CLT é de 1943 e a Constituição de 1988 (art. 7º) garante 13º, férias com um terço a mais e jornada diária de até 8 horas. Esta semana a jornada semanal caiu para 42 horas.
+Aqui no ES: os garis de Guarapari ficaram mais de uma semana em greve; segundo a prefeitura, as verbas foram pagas por via judicial, e a coleta voltou em 16/12 (A Gazeta).
 Que direito você já teve que cobrar? Conta aqui 👇 Explicação completa no carrossel, com bibliografia.
 #PílulaVermelha #DireitosTrabalhistas #CLT #Marx #EspíritoSanto #ClasseTrabalhadora #PinhãoVermelho
 Segue @pinhaovermelho
@@ -62,13 +62,13 @@ TikTok: Pílula Vermelha nº 9: direito trabalhista não caiu do céu 💊 Qual 
 
 Carrossel (IG/FB/TikTok):
 Pílula Vermelha nº 9, o carrossel 💊 Direitos trabalhistas: o que são, onde estão (CLT, Constituição, convenção coletiva), exemplos do ES e bibliografia. Deslize →
-Bibliografia: Marx, O Capital, livro 1, cap. 8; CLT (Decreto-Lei 5.452/1943); CF/1988, art. 7º; A Gazeta e ES Fala.
+Bibliografia: Marx, O Capital, livro 1, cap. 8, seções 6 e 7; CLT (Decreto-Lei 5.452/1943); CF/1988, art. 7º; A Gazeta e ES Fala.
 #PílulaVermelha #DireitosTrabalhistas #PinhãoVermelho
 Segue @pinhaovermelho
 
 ### YouTube Short
 Título: Pílula Vermelha nº 9: direitos trabalhistas
-Descrição: Direitos trabalhistas são conquistas. Segundo Marx (O Capital, livro 1, cap. 8), a limitação legal da jornada resultou de uma longa luta entre capitalistas e trabalhadores. No Brasil: CLT (1943) e Constituição de 1988, art. 7º. Exemplo no ES: garis de Guarapari (A Gazeta). Siga o Pinhão Vermelho.
+Descrição: Direitos trabalhistas são conquistas. Segundo Marx (O Capital, livro 1, cap. 8, seções 6 e 7), a limitação legal da jornada resultou de uma longa luta entre capitalistas e trabalhadores. No Brasil: CLT (1943) e Constituição de 1988, art. 7º. Exemplo no ES: garis de Guarapari (A Gazeta). Siga o Pinhão Vermelho.
 Tags: pílula vermelha, direitos trabalhistas, clt, marx, o capital, guarapari, espírito santo, pinhão vermelho
 Não é conteúdo para crianças.
 
