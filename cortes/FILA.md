@@ -15,3 +15,5 @@ Enviados e apagados em 17/12: corte-1, corte-2. Enviados e apagados em 18/12: co
 Estoque de cortes prontos (não agendados): 0.
 
 AVISO: faltam cortes para sexta 18/12 e sábado 19/12 (precisa do vídeo longo novo).
+
+18/12/2026: sem corte hoje (video longo nao sera feito). Prontos NAO agendados em fila/: 2026-12-18-noticia-piso-vitoria.mp4 e 2026-12-18-pilula9-direitos-trabalhistas.mp4; carrossel n 9 em carrosseis/2026-12-18/. Aguardam aprovacao do gerente.
