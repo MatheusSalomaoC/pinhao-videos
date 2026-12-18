@@ -10,11 +10,12 @@
 - nº 6 (15/12/2026): burguesia
 - nº 7 (16/12/2026): luta de classes
 - nº 8 (17/12/2026): sindicato
+- nº 9 (18/12/2026): direitos trabalhistas
 
 ## Fila de sugestões (número e data previstos)
-- nº 9 (18/12, sexta): direitos trabalhistas
 - nº 10 (19/12, sábado): exército industrial de reserva (desemprego)
 - nº 11 (20/12): reforma agrária
 - nº 12 (21/12): cooperativismo
 
 Regras: atribuir a definição ao autor ("segundo Marx", "para Engels"); só fatos e números verificáveis; exemplos do Brasil e do ES (porto, mineração, Vale, ArcelorMittal, café, pesca, Transcol, indústria, servidores).
+- nº 13 (22/12): trabalho assalariado
