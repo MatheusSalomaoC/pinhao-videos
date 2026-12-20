@@ -21,3 +21,7 @@ AVISO: faltam cortes para sexta 18/12 e sábado 19/12 (precisa do vídeo longo n
 19/12/2026: limpeza feita (fila/ e carrosseis/2026-12-18 apagados; tudo sent no Buffer). Estoque de cortes prontos (não agendados): 0.
 
 AVISO: faltam cortes para sábado 19/12 (1) e domingo 20/12 (2). Precisa do vídeo longo novo.
+
+20/12/2026: Buffer sem posts agendados; nada a apagar. Estoque de cortes prontos (não agendados): 0.
+
+AVISO: faltam cortes para domingo 20/12 (2). Precisa do vídeo longo novo.
