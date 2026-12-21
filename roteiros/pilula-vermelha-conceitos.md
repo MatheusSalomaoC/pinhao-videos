@@ -13,9 +13,9 @@
 - nº 9 (18/12/2026): direitos trabalhistas
 - nº 10 (19/12/2026): exército industrial de reserva (desemprego)
 - nº 11 (20/12/2026): reforma agrária
+- nº 12 (21/12/2026): cooperativismo (proposta; sem aprovação do editor)
 
 ## Fila de sugestões (número e data previstos)
-- nº 12 (21/12): cooperativismo
 
 Regras: atribuir a definição ao autor ("segundo Marx", "para Engels"); só fatos e números verificáveis; exemplos do Brasil e do ES (porto, mineração, Vale, ArcelorMittal, café, pesca, Transcol, indústria, servidores).
 - nº 13 (22/12): trabalho assalariado

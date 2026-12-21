@@ -25,3 +25,5 @@ AVISO: faltam cortes para sábado 19/12 (1) e domingo 20/12 (2). Precisa do víd
 20/12/2026: Buffer sem posts agendados; nada a apagar. Estoque de cortes prontos (não agendados): 0.
 
 AVISO: faltam cortes para domingo 20/12 (2). Precisa do vídeo longo novo.
+
+21/12/2026: enviados (feed e stories sent) e apagados de fila/: r2-c1 (dedo no parapeito) e r2-c2 (MPF x Iema). Agendados (mantidos): c3 e c4 (21/12), c5 e c6 (22/12, arquivos fora de fila/). Estoque de cortes prontos (não agendados): 0. O dia seguinte (22/12) já tem 2 cortes agendados; faltam cortes a partir de quarta 23/12.
