@@ -6,7 +6,7 @@ Esta semana (20 a 26/12) não há notícia nem Pílula: o foco é divulgar o R2 
 
 ## YouTube Short do c1 (domingo)
 Arquivo: projeto\entregas\2026-12-20-r2-cortes\c1-M01-dedo-no-parapeito.mp4 (38 s, vertical, com música e efeitos)
-Sugestão de horário: depois das 21:00 (pelo menos 3 h depois do corte do Instagram, que sai 17:30).
+Sugestão de horário: 15:00 (o corte c1 sai no Instagram às 12:00; deixar pelo menos 3 h).
 
 Título: Passa o dedo no parapeito da janela: o pó preto da Grande Vitória
 Descrição:
@@ -15,6 +15,6 @@ Vídeo completo: https://youtu.be/7QD3KP844y0
 #Shorts #PóPreto #GrandeVitória #Tubarão #Vale #ArcelorMittal #EspíritoSanto #PinhãoVermelho
 (caixa "conteúdo sintético": decisão sua)
 
-## Próximos Shorts (um por dia, mesmo texto de legendas-r2.txt)
-Seg 21: c2 · Ter 22: c3 · Qua 23: c4 · Qui 24: c5 · Sex 25: c6. Títulos e descrições prontos em
-projeto\entregas\2026-12-20-r2-cortes\legendas-r2.txt (seção "YouTube Short" de cada corte, já com o link a colar).
+## Shorts: 2 por dia (atualizado 20/12 11h30, mesmo texto de legendas-r2.txt)
+Dom 20: c1 15:00 e c2 20:00 · Seg 21: c3 15:00 e c4 20:00 · Ter 22: c5 15:00 e c6 20:00.
+Títulos e descrições prontos em projeto\entregas\2026-12-20-r2-cortes\legendas-r2.txt (seção "YouTube Short" de cada corte, com o link a colar). WhatsApp adiado.
