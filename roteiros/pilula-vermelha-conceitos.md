@@ -19,8 +19,9 @@
 - nº 15 (24/12/2026): mercadoria e valor (proposta; sem aprovação do editor; com carrossel)
 
 - nº 16 (25/12/2026): alienação (proposta; sem aprovação do editor; sem carrossel, é sexta)
+- nº 17 (26/12/2026): acumulação primitiva (proposta; sem aprovação do editor; sem carrossel da Pílula, é sábado)
 
 ## Fila de sugestões (número e data previstos)
 
 Regras: atribuir a definição ao autor ("segundo Marx", "para Engels"); só fatos e números verificáveis; exemplos do Brasil e do ES (porto, mineração, Vale, ArcelorMittal, café, pesca, Transcol, indústria, servidores).
-- nº 17 (26/12) em diante (ideias): acumulação primitiva, Estado e classe dominante, fetichismo da mercadoria, capital constante e variável
+- nº 18 (27/12) em diante (ideias): Estado e classe dominante, fetichismo da mercadoria, capital constante e variável

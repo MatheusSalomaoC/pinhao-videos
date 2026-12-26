@@ -35,3 +35,5 @@ AVISO: faltam cortes para domingo 20/12 (2). Precisa do vídeo longo novo.
 24/12/2026: nada enviado novo para apagar (fila/ e carrosseis/ vazios). Agendados mantidos: pó preto de 24 a 26/12. Estoque de cortes prontos (não agendados): 0 (1 se o editor tirar "Quem fica com o lucro?" do dia 24 por causa dos limites). Amanhã (25/12) tem 2 cortes agendados; sábado 26/12 também. Domingo 27/12 (2 cortes) ainda não tem: precisa do vídeo longo novo.
 
 25/12/2026: nada novo para apagar (posts de 24/12 sent; fila/, cortes/ e carrosseis/ vazios). Agendados mantidos: pó preto 25 e 26/12. Estoque de cortes prontos (não agendados): 0. O dia seguinte (26/12, sábado) já tem 2 cortes agendados. Domingo 27/12 (2 cortes) ainda não tem: precisa do vídeo longo novo.
+
+26/12/2026: nada novo para apagar (posts até 25/12 sent; fila/, cortes/ e carrosseis/ vazios). Agendados mantidos: pó preto de 26/12 ("O que mostram as medições?" e "E o que pesa contra?"). Sugestão: tirar o corte B de 26/12 por causa do carrossel. Estoque de cortes prontos (não agendados): 0. Domingo 27/12 (2 cortes) não tem nada: precisa do vídeo longo novo.
