@@ -20,8 +20,9 @@
 
 - nº 16 (25/12/2026): alienação (proposta; sem aprovação do editor; sem carrossel, é sexta)
 - nº 17 (26/12/2026): acumulação primitiva (proposta; sem aprovação do editor; sem carrossel da Pílula, é sábado)
+- nº 18 (27/12/2026): Estado e classe dominante (proposta; sem aprovação do editor; sem carrossel, é domingo)
 
 ## Fila de sugestões (número e data previstos)
 
 Regras: atribuir a definição ao autor ("segundo Marx", "para Engels"); só fatos e números verificáveis; exemplos do Brasil e do ES (porto, mineração, Vale, ArcelorMittal, café, pesca, Transcol, indústria, servidores).
-- nº 18 (27/12) em diante (ideias): Estado e classe dominante, fetichismo da mercadoria, capital constante e variável
+- nº 19 (28/12) em diante (ideias): fetichismo da mercadoria, capital constante e variável
