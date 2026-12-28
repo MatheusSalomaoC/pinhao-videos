@@ -39,3 +39,5 @@ AVISO: faltam cortes para domingo 20/12 (2). Precisa do vídeo longo novo.
 26/12/2026: nada novo para apagar (posts até 25/12 sent; fila/, cortes/ e carrosseis/ vazios). Agendados mantidos: pó preto de 26/12 ("O que mostram as medições?" e "E o que pesa contra?"). Sugestão: tirar o corte B de 26/12 por causa do carrossel. Estoque de cortes prontos (não agendados): 0. Domingo 27/12 (2 cortes) não tem nada: precisa do vídeo longo novo.
 
 27/12/2026: Buffer sem posts agendados; nada a apagar (fila/, cortes/, carrosseis/ vazios). Estoque de cortes prontos (não agendados): 0. Amanhã (28/12, segunda) precisa de 2 cortes e não há nenhum: precisa do vídeo longo novo.
+
+28/12/2026: Buffer sem posts agendados; nada a apagar (fila/, cortes/, carrosseis/ vazios). Estoque de cortes prontos (não agendados): 0. Amanhã (29/12, terça, dia de carrossel) precisa de 1 corte e não há nenhum: precisa do vídeo longo novo.
