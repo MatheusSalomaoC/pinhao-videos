@@ -41,3 +41,5 @@ AVISO: faltam cortes para domingo 20/12 (2). Precisa do vídeo longo novo.
 27/12/2026: Buffer sem posts agendados; nada a apagar (fila/, cortes/, carrosseis/ vazios). Estoque de cortes prontos (não agendados): 0. Amanhã (28/12, segunda) precisa de 2 cortes e não há nenhum: precisa do vídeo longo novo.
 
 28/12/2026: Buffer sem posts agendados; nada a apagar (fila/, cortes/, carrosseis/ vazios). Estoque de cortes prontos (não agendados): 0. Amanhã (29/12, terça, dia de carrossel) precisa de 1 corte e não há nenhum: precisa do vídeo longo novo.
+
+29/12/2026: Buffer sem posts agendados; nada a apagar (fila/, cortes/, carrosseis/ vazios). Estoque de cortes prontos (não agendados): 0. Amanhã (30/12, quarta) precisa de 2 cortes e não há nenhum: precisa do vídeo longo novo.
