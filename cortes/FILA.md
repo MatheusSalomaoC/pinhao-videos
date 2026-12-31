@@ -45,3 +45,5 @@ AVISO: faltam cortes para domingo 20/12 (2). Precisa do vídeo longo novo.
 29/12/2026: Buffer sem posts agendados; nada a apagar (fila/, cortes/, carrosseis/ vazios). Estoque de cortes prontos (não agendados): 0. Amanhã (30/12, quarta) precisa de 2 cortes e não há nenhum: precisa do vídeo longo novo.
 
 30/12/2026: nada a apagar no repositório (fila/, cortes/ e carrosseis/ vazios; posts sent de 29/12 têm mídia só no Buffer). Agendados mantidos no Buffer: cortes do pó preto e do Rio Doce até 02/01 (IG e TikTok no limite de 10). Estoque de cortes prontos (não agendados): 0. O dia seguinte (31/12, quinta, dia de carrossel) já tem 1 corte agendado (Rio Doce). Sexta 01/01 (vídeo longo) tem só 1 corte agendado e precisa de 2: precisa do vídeo longo novo.
+
+31/12/2026: nada a apagar (fila/, cortes/ e carrosseis/ vazios; posts enviados têm mídia só no Buffer). Agendados mantidos: IG 8 e TikTok 8. Estoque de cortes prontos (não agendados): 0. AVISO: amanhã (01/01, sexta) precisa de 2 cortes; só 1 agendado (Rio Doce). Precisa do vídeo longo novo.
