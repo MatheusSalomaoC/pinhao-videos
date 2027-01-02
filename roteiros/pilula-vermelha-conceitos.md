@@ -26,8 +26,9 @@
 - nº 21 (30/12/2026): mais-valia relativa (proposta; sem aprovação do editor; sem carrossel, é quarta)
 - nº 22 (31/12/2026): maquinaria (proposta; sem aprovação do editor; com carrossel, é quinta)
 - nº 23 (01/01/2027): taxa de lucro (proposta; sem aprovação do editor; sem carrossel, é sexta)
+- nº 24 (02/01/2027): composição orgânica do capital (proposta; sem aprovação do editor; sem carrossel da Pílula, é sábado)
 
 ## Fila de sugestões (número e data previstos)
 
 Regras: atribuir a definição ao autor ("segundo Marx", "para Engels"); só fatos e números verificáveis; exemplos do Brasil e do ES (porto, mineração, Vale, ArcelorMittal, café, pesca, Transcol, indústria, servidores).
-- nº 24 (02/01, sábado) em diante (ideias): composição orgânica do capital, trabalho produtivo e improdutivo, lei geral da acumulação capitalista
+- nº 25 (03/01, domingo) em diante (ideias): trabalho produtivo e improdutivo, lei geral da acumulação capitalista

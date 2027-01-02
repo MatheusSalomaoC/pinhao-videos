@@ -49,3 +49,5 @@ AVISO: faltam cortes para domingo 20/12 (2). Precisa do vídeo longo novo.
 31/12/2026: nada a apagar (fila/, cortes/ e carrosseis/ vazios; posts enviados têm mídia só no Buffer). Agendados mantidos: IG 8 e TikTok 8. Estoque de cortes prontos (não agendados): 0. AVISO: amanhã (01/01, sexta) precisa de 2 cortes; só 1 agendado (Rio Doce). Precisa do vídeo longo novo.
 
 01/01/2027: nada a apagar (fila/, cortes/ e carrosseis/ vazios). Agendados mantidos no Buffer: IG 6 e TikTok 6 (até 05/01). Estoque de cortes prontos (não agendados): 0. Amanhã (02/01, sábado) tem 1 corte agendado (Vale); domingo 03/01 precisa de 2 e não há nenhum: precisa do vídeo longo novo.
+
+02/01/2027: nada a apagar (fila/, cortes/ e carrosseis/ vazios; posts enviados até 01/01). Agendados mantidos: IG 6 e TikTok 6 (até 05/01). Estoque de cortes prontos (não agendados): 0. Amanhã (03/01, domingo) tem 2 cortes agendados (IG 12h00 e 21h00). Segunda 04/01 tem só 1 (precisa de 2): precisa do vídeo longo novo.
